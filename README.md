@@ -25,6 +25,6 @@ Estudante do Ensino Médio com ênfase em informática, em Santo André - SP. Te
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [🌤️ TempoFácil](https://github.com/henriquecpreto-svg/tempo-facil) ([site](https://tempo-facil.vercel.app)) | Consulta o clima atual de qualquer cidade | HTML, CSS, JavaScript, Vercel |
-| [🚀 Mission Trainer](https://github.com/henriquecpreto-svg/Build-a-Junior-Astronaut-Mission-Trainer) | Jogo de sobrevivência em Marte, projeto do NASA Space Apps Challenge 2026 | JavaScript |
+| [🚀 Mission Trainer](https://github.com/henriquecpreto-svg/Build-a-Junior-Astronaut-Mission-Trainer) | Jogo de sobrevivência em Marte, projeto do NASA Space Apps Challenge 2026 | HTML, CSS, JavaScript, Vercel |
 
 
