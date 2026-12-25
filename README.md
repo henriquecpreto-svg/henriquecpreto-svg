@@ -27,11 +27,4 @@ Estudante do Ensino Médio com ênfase em informática, em Santo André - SP. Te
 | [🌤️ TempoFácil](https://github.com/henriquecpreto-svg/tempo-facil) ([site](https://tempo-facil.vercel.app)) | Consulta o clima atual de qualquer cidade | HTML, CSS, JavaScript, Vercel |
 | [🚀 Mission Trainer](https://github.com/henriquecpreto-svg/Build-a-Junior-Astronaut-Mission-Trainer) | Jogo de sobrevivência em Marte, projeto do NASA Space Apps Challenge 2026 | JavaScript |
 
-## 📊 Estatísticas
 
-<div align="center">
-
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=henriquecpreto-svg&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=henriquecpreto-svg&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
-
-</div>
