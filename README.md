@@ -31,7 +31,7 @@ Estudante do Ensino Médio com ênfase em informática, em Santo André - SP. Te
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=henriquecpreto-svg&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=henriquecpreto-svg&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=henriquecpreto-svg&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=henriquecpreto-svg&layout=compact&theme=github_dark&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
 
 </div>
